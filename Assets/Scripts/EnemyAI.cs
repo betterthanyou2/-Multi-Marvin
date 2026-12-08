@@ -32,7 +32,7 @@ public class EnemyAI : MonoBehaviour
     private bool IsWaiting;
     private float timeSincePlayerLost;
     private bool _isBiting;
-
+}
 
 public interface IDamageable
 {
