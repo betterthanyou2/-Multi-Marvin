@@ -97,10 +97,10 @@ public class enemyAI : MonoBehaviour, IDamageable
         }
 
         private void Awake()
-    {
-        agent = GetComponent<NavMeshAgent>();
+        {
+            agent = GetComponent<NavMeshAgent>();
             animator = GetComponent<Animator>();
-    }
+        }
 
     private void Start()
     {
